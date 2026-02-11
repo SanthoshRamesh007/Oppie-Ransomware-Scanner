@@ -64,21 +64,7 @@ and open another terminal and run the following command
 python cmp2v2.py
 ```
 [Now everything works perfectly!!!]
-## License
 
-This project is licensed under the Apache License, Version 2.0. See the [LICENSE](./LICENSE) file for more information.
-
-## Contributers 
-
-- [Santhosh](https://www.linkedin.com/in/santhosh-r-43a161227/)
-
-- [Vishnudharan](https://www.linkedin.com/in/vishnudharan-baskar/)
-
-- [Shalini](https://www.linkedin.com/in/shalini-gr-7131a0291/)
-
-- [Saran](https://www.linkedin.com/in/saran-r-k-0688b631b/)
-
-- [Vishnu G](https://www.linkedin.com/in/vishnu-g-13696931b?lipi=urn%3Ali%3Apage%3Ad_flagship3_profile_view_base_contact_details%3BmWohIHpFR1utOM3ebqpZlw%3D%3D)
 
 
 
